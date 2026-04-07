@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Intimate Yes No Maybe Explicit</title>
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=boska@400,500,700&display=swap" rel="stylesheet" />
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem;
+      --color-bg: #f7f6f2; --color-surface: #f9f8f5; --color-surface-2: #fbfbf9; --color-border: #d4d1ca;
+      --color-text: #28251d; --color-text-muted: #6f6b63; --color-text-inverse: #f9f8f4;
+      --color-primary: #01696f; --color-primary-hover: #0c4e54;
+      --color-success: #437a22; --color-success-soft: #d9e6d0;
+      --color-warning: #9c6b16; --color-warning-soft: #efe1bc;
+      --color-error: #8a314f; --color-error-soft: #ead3dc;
+      --radius-sm: 0.5rem; --radius-md: 0.85rem; --radius-lg: 1.25rem; --radius-full: 9999px;
+      --shadow-sm: 0 1px 2px rgba(30, 26, 20, 0.06);
+      --shadow-md: 0 10px 30px rgba(30, 26, 20, 0.09);
+      --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      --font-display: 'Boska', Georgia, serif;
+      --font-body: 'Satoshi', system-ui, sans-serif;
+    }
+    [data-theme="dark"] {
+      --color-bg: #171614; --color-surface: #1c1b19; --color-surface-2: #201f1d; --color-border: #393836;
+      --color-text: #e2e0db; --color-text-muted: #aaa59d; --color-text-inverse: #191816;
+      --color-primary: #4f98a3; --color-primary-hover: #6aaebb;
+      --color-success: #8cc26b; --color-success-soft: #2c3927;
+      --color-warning: #edb336; --color-warning-soft: #433921;
+      --color-error: #d67aa0; --color-error-soft: #432a35;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.24);
+      --shadow-md: 0 14px 36px rgba(0,0,0,.38);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; font-family: var(--font-body); font-size: var(--text-base); line-height: 1.6; background: var(--color-bg); color: var(--color-text); }
+    h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; }
+    p { margin: 0; max-width: 68ch; }
+    button, input, summary { font: inherit; }
+    button { cursor: pointer; border: 0; }
+    .app { max-width: 980px; margin: 0 auto; padding: var(--space-4); }
+    .topbar, .toolbar, .actions, .chips, .brand, .category-head { display: flex; align-items: center; }
+    .topbar, .toolbar, .category-head { justify-content: space-between; }
+    .actions, .chips, .brand, .toolbar, .topbar, .category-head { gap: var(--space-3); }
+    .hero, .panel { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+    .hero, .panel { padding: var(--space-5); }
+    .hero { display: grid; gap: var(--space-5); margin: 1rem 0 1.25rem; }
+    .eyebrow, .tiny { font-size: var(--text-xs); color: var(--color-text-muted); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-weight: 700; }
+    .hero h1 { font-size: var(--text-xl); max-width: 14ch; }
+    .hero-grid, .grid-2, .checklist, .category, .field, .results-list { display: grid; gap: var(--space-4); }
+    .chip { padding: .45rem .8rem; border-radius: var(--radius-full); background: var(--color-surface-2); border: 1px solid var(--color-border); font-size: var(--text-sm); }
+    .btn { min-height: 44px; padding: .85rem 1.15rem; border-radius: var(--radius-full); font-weight: 700; transition: transform var(--transition), background var(--transition); }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--color-primary); color: var(--color-text-inverse); }
+    .btn-primary:hover { background: var(--color-primary-hover); }
+    .btn-secondary { background: transparent; color: var(--color-text); border: 1px solid var(--color-border); }
+    .layout { display: grid; gap: var(--space-6); }
+    label { font-weight: 700; }
+    input[type="text"], input[type="password"] { width: 100%; min-height: 48px; border-radius: var(--radius-md); border: 1px solid var(--color-border); background: var(--color-surface-2); color: var(--color-text); padding: .85rem 1rem; }
+    .status { padding: .85rem 1rem; border-radius: var(--radius-md); font-size: var(--text-sm); }
+    .success { background: var(--color-success-soft); color: var(--color-success); }
+    .warn { background: var(--color-warning-soft); color: var(--color-warning); }
+    .error { background: var(--color-error-soft); color: var(--color-error); }
+    .hidden { display: none !important; }
+    .progress { height: 10px; background: var(--color-surface-2); border-radius: var(--radius-full); overflow: hidden; border: 1px solid var(--color-border); }
+    .progress > span { display: block; height: 100%; background: var(--color-primary); width: 0; transition: width var(--transition); }
+    .card, .result-card, details { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
+    .card, .result-card { padding: var(--space-4); display: grid; gap: var(--space-3); }
+    .item-title { font-weight: 700; }
+    .item-note { color: var(--color-text-muted); font-size: var(--text-sm); }
+    .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); }
+    .choice input { position: absolute; opacity: 0; }
+    .choice label { min-height: 48px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-md); border: 1px solid var(--color-border); background: var(--color-surface); font-weight: 700; }
+    .choice input:checked + label.yes { background: var(--color-success-soft); color: var(--color-success); }
+    .choice input:checked + label.maybe { background: var(--color-warning-soft); color: var(--color-warning); }
+    .choice input:checked + label.no { background: var(--color-error-soft); color: var(--color-error); }
+    details { padding: var(--space-3) var(--space-4); }
+    summary { cursor: pointer; font-weight: 700; }
+    @media (min-width: 760px) { .hero-grid, .grid-2, .layout { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--color-surface-2);border:1px solid var(--color-border);">❤</div>
+        <div><div class="eyebrow">Private & respectful</div><strong>Intimate Yes / No / Maybe</strong></div>
+      </div>
+      <button class="btn btn-secondary" type="button" data-theme-toggle aria-label="Switch theme">☾</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-grid">
+          <div><div class="eyebrow">Built for two phones</div><h1>Explore explicit ideas while keeping each other’s no list private.</h1></div>
+          <div><p>No responses stay hidden on purpose so the app supports honest answers and consent-focused conversation.</p></div>
+        </div>
+        <div class="chips"><span class="chip">More explicit items</span><span class="chip">Private no answers</span><span class="chip">Phone friendly</span><span class="chip">Consent first</span></div>
+        <div class="actions"><button class="btn btn-primary" type="button" id="startHost">Create your list</button><button class="btn btn-secondary" type="button" id="joinGuest">Join with code</button></div>
+      </section>
+      <section class="layout">
+        <div class="panel" id="setupPanel">
+          <div class="toolbar"><h2>Set up</h2><span class="tiny">Step 1</span></div>
+          <div class="grid-2">
+            <div class="field"><label for="personName">Your name</label><input id="personName" type="text" maxlength="28" placeholder="Example: Alex" /></div>
+            <div class="field"><label for="partnerName">Partner’s name</label><input id="partnerName" type="text" maxlength="28" placeholder="Example: Jamie" /></div>
+            <div class="field"><label for="sessionCode">Room code</label><input id="sessionCode" type="text" maxlength="12" placeholder="Tap generate or type your own" /></div>
+            <div class="field"><label for="privatePin">Your private PIN</label><input id="privatePin" type="password" inputmode="numeric" maxlength="8" placeholder="4 to 8 digits" /></div>
+          </div>
+          <div class="actions" style="margin-top: 1rem;"><button class="btn btn-secondary" type="button" id="generateCode">Generate code</button><button class="btn btn-primary" type="button" id="beginChecklist">Open checklist</button></div>
+          <p class="tiny" style="margin-top: .85rem;">Use the same page on both phones and the same room code. You will only see the other person’s yes and maybe items in the comparison section.</p>
+          <div id="setupStatus" class="status warn" style="margin-top: 1rem;">Fill it out separately, then compare together.</div>
+        </div>
+        <aside class="panel">
+          <div class="toolbar"><h2>How it works</h2><span class="tiny">Consent first</span></div>
+          <div class="results-list">
+            <div class="result-card"><strong>1. Fill it out separately</strong><p>Each person marks every item as yes, maybe, or no on their own phone.</p></div>
+            <div class="result-card"><strong>2. Compare only the safe parts</strong><p>The comparison view shows mutual overlap plus the other person’s yes and maybe responses.</p></div>
+            <div class="result-card"><strong>3. Keep no private</strong><p>No items stay hidden so either of you can answer honestly without feeling exposed.</p></div>
+          </div>
+          <details style="margin-top: 1rem;"><summary>Included categories</summary><p style="margin-top: .75rem;">Affection, atmosphere, communication, sensory ideas, explicit touch, positions and pace, dirty talk and fantasy, toys and kink, and aftercare.</p></details>
+        </aside>
+      </section>
+      <section class="panel hidden" id="checklistPanel" style="margin-top: 1.5rem;">
+        <div class="toolbar"><div><h2>Checklist</h2><p class="tiny">Only your answers are visible on this phone.</p></div><div style="min-width:180px;flex:1;max-width:280px;"><div class="progress"><span id="progressBar"></span></div><div class="tiny" id="progressText" style="margin-top:.35rem;text-align:right;">0 complete</div></div></div>
+        <form id="checklistForm" class="checklist"></form>
+        <div class="actions" style="margin-top: 1rem;"><button class="btn btn-primary" type="button" id="saveResponses">Save my answers</button><button class="btn btn-secondary" type="button" id="openResults">See comparison</button></div>
+        <div id="formStatus" class="status warn" style="margin-top: 1rem;">Nothing is saved until you tap “Save my answers.”</div>
+      </section>
+      <section class="panel hidden" id="resultsPanel" style="margin-top: 1.5rem;">
+        <div class="toolbar"><div><h2>Comparison</h2><p class="tiny">You will never see your partner’s no responses here.</p></div><button class="btn btn-secondary" type="button" id="refreshResults">Refresh</button></div>
+        <div id="resultsStatus" class="status warn">Both of you need to save your answers with the same room code before the comparison fully appears.</div>
+        <div class="grid-2" style="margin-top:1rem;">
+          <div class="panel" style="padding:1rem;box-shadow:none;"><h3 style="font-family:var(--font-body);font-size:var(--text-base);">Mutual yes</h3><div id="mutualYes" class="results-list" style="margin-top:.75rem;"></div></div>
+          <div class="panel" style="padding:1rem;box-shadow:none;"><h3 style="font-family:var(--font-body);font-size:var(--text-base);">Mutual maybe / discuss</h3><div id="mutualMaybe" class="results-list" style="margin-top:.75rem;"></div></div>
+          <div class="panel" style="padding:1rem;box-shadow:none;"><h3 style="font-family:var(--font-body);font-size:var(--text-base);">Your partner’s yes</h3><div id="partnerYes" class="results-list" style="margin-top:.75rem;"></div></div>
+          <div class="panel" style="padding:1rem;box-shadow:none;"><h3 style="font-family:var(--font-body);font-size:var(--text-base);">Your partner’s maybe</h3><div id="partnerMaybe" class="results-list" style="margin-top:.75rem;"></div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    const items = [
+      { cat: 'Affection', title: 'Long make-out session', note: 'No goal, just time together.' },
+      { cat: 'Affection', title: 'Extended cuddling', note: 'Before or after intimacy.' },
+      { cat: 'Affection', title: 'Massage your partner with oil or lotion', note: 'Giving slow, relaxing touch.' },
+      { cat: 'Affection', title: 'Receive a massage with oil or lotion', note: 'Letting your partner take the lead.' },
+      { cat: 'Affection', title: 'Shower or bath together', note: 'Warm, low-pressure closeness.' },
+      { cat: 'Atmosphere', title: 'Candles or low lighting', note: 'Set a softer mood.' },
+      { cat: 'Atmosphere', title: 'Music playlist for intimacy', note: 'Choose songs together.' },
+      { cat: 'Atmosphere', title: 'Hotel night or staycation vibe at home', note: 'A change of setting.' },
+      { cat: 'Atmosphere', title: 'Dress up a little for your partner', note: 'Anything from nice clothes to favorite sleepwear.' },
+      { cat: 'Atmosphere', title: 'Watch your partner dress up for you', note: 'Enjoy the buildup and visual anticipation.' },
+      { cat: 'Communication', title: 'Share fantasies in general terms', note: 'Talk first, no pressure to act.' },
+      { cat: 'Communication', title: 'Use a check-in word during intimacy', note: 'Pause and adjust comfortably.' },
+      { cat: 'Communication', title: 'Ask for more verbal guidance', note: 'Saying what feels good in the moment.' },
+      { cat: 'Communication', title: 'Plan an intimacy date on the calendar', note: 'Intentional time, not obligation.' },
+      { cat: 'Playful novelty', title: 'Try a new room in the house', note: 'Keep it light and fun.' },
+      { cat: 'Playful novelty', title: 'Read or listen to erotic material together', note: 'Use it as inspiration if you both want to.' },
+      { cat: 'Playful novelty', title: 'Take turns being the planner', note: 'One person sets the tone for the evening.' },
+      { cat: 'Playful novelty', title: 'Use a blindfold on your partner', note: 'Only if it feels safe and welcome.' },
+      { cat: 'Playful novelty', title: 'Let your partner blindfold you', note: 'Only if it feels safe and welcome.' },
+      { cat: 'Sensory', title: 'More kissing on neck and shoulders', note: 'Gentle focus on anticipation.' },
+      { cat: 'Sensory', title: 'Slow teasing and delayed pace', note: 'Stay unhurried.' },
+      { cat: 'Sensory', title: 'Temperature play with safe warm or cool sensations', note: 'Start mild and communicate clearly.' },
+      { cat: 'Sensory', title: 'More eye contact', note: 'Stay emotionally connected.' },
+      { cat: 'Explicit touch', title: 'Mutual masturbation', note: 'Touching yourselves together at the same time.' },
+      { cat: 'Explicit touch', title: 'Partner watches you masturbate', note: 'Letting your partner watch and learn what feels best for you.' },
+      { cat: 'Explicit touch', title: 'Watch your partner masturbate', note: 'Watching your partner show you how they like to be touched.' },
+      { cat: 'Explicit touch', title: 'Give oral sex', note: 'Going down on your partner.' },
+      { cat: 'Explicit touch', title: 'Receive oral sex', note: 'Letting your partner go down on you.' },
+      { cat: 'Explicit touch', title: 'Give manual stimulation focused on orgasm', note: 'Using your hands to bring your partner to climax.' },
+      { cat: 'Explicit touch', title: 'Receive manual stimulation focused on orgasm', note: 'Letting your partner use their hands on you.' },
+      { cat: 'Explicit touch', title: 'Watch your partner orgasm', note: 'A more visual and expressive kind of intimacy.' },
+      { cat: 'Explicit touch', title: '69 position', note: 'Simultaneously giving and receiving oral sex.' },
+      { cat: 'Explicit touch', title: 'Give rimming', note: 'Only with strong consent and hygiene boundaries.' },
+      { cat: 'Explicit touch', title: 'Receive rimming', note: 'Only with strong consent and hygiene boundaries.' },
+      { cat: 'Positions and pace', title: 'Try a new intercourse position', note: 'Experiment with comfort, not performance.' },
+      { cat: 'Positions and pace', title: 'Slower, more sensual intercourse', note: 'Prioritize connection and rhythm.' },
+      { cat: 'Positions and pace', title: 'Quicker, more urgent sex', note: 'More intensity and less buildup.' },
+      { cat: 'Positions and pace', title: 'Morning sex', note: 'A different energy than nighttime.' },
+      { cat: 'Positions and pace', title: 'Sex in front of a mirror', note: 'A little more visual intensity.' },
+      { cat: 'Positions and pace', title: 'Give anal play', note: 'Could mean external touch, plugs, or penetration depending on comfort.' },
+      { cat: 'Positions and pace', title: 'Receive anal play', note: 'Could mean external touch, plugs, or penetration depending on comfort.' },
+      { cat: 'Dirty talk and fantasy', title: 'Talk dirty to your partner', note: 'Could be sweet, playful, dominant, or explicit.' },
+      { cat: 'Dirty talk and fantasy', title: 'Hear your partner talk dirty to you', note: 'Listen to erotic or direct language during intimacy.' },
+      { cat: 'Dirty talk and fantasy', title: 'Give real-time instructions', note: 'Directing exactly what you want done.' },
+      { cat: 'Dirty talk and fantasy', title: 'Receive real-time instructions', note: 'Following your partner’s spoken guidance.' },
+      { cat: 'Dirty talk and fantasy', title: 'Roleplay', note: 'Light, playful scenarios can count too.' },
+      { cat: 'Dirty talk and fantasy', title: 'Sexting during the day', note: 'Build anticipation before you see each other.' },
+      { cat: 'Dirty talk and fantasy', title: 'Share a specific fantasy you might want to try', note: 'Describe conditions that would make it feel safe.' },
+      { cat: 'Toys and kink', title: 'Use a vibrator together', note: 'Can be during foreplay or intercourse.' },
+      { cat: 'Toys and kink', title: 'Use a toy on your partner', note: 'Explore only what feels comfortable for both of you.' },
+      { cat: 'Toys and kink', title: 'Let your partner use a toy on you', note: 'Explore only what feels comfortable for both of you.' },
+      { cat: 'Toys and kink', title: 'Spank your partner', note: 'Decide intensity and boundaries first.' },
+      { cat: 'Toys and kink', title: 'Be spanked by your partner', note: 'Decide intensity and boundaries first.' },
+      { cat: 'Toys and kink', title: 'Pull your partner’s hair', note: 'Only with clear agreement on pressure.' },
+      { cat: 'Toys and kink', title: 'Have your hair pulled by your partner', note: 'Only with clear agreement on pressure.' },
+      { cat: 'Toys and kink', title: 'Restrain your partner with cuffs or ties', note: 'Keep it light, consensual, and easy to stop.' },
+      { cat: 'Toys and kink', title: 'Be restrained by your partner with cuffs or ties', note: 'Keep it light, consensual, and easy to stop.' },
+      { cat: 'Toys and kink', title: 'Control your partner’s orgasm or edging', note: 'Delaying climax on purpose.' },
+      { cat: 'Toys and kink', title: 'Let your partner control your orgasm or edging', note: 'Delaying climax on purpose.' },
+      { cat: 'Aftercare', title: 'Snacks or water after intimacy', note: 'Comfort and recovery.' },
+      { cat: 'Aftercare', title: 'Talk afterward about what felt best', note: 'Keep it kind and simple.' },
+      { cat: 'Aftercare', title: 'Hold each other quietly after', note: 'No need to rush.' },
+      { cat: 'Aftercare', title: 'Set one idea to revisit next time', note: 'A gentle follow-up plan.' }
+    ];
+    const el = (s) => document.querySelector(s);
+    const form = el('#checklistForm');
+    const personName = el('#personName');
+    const partnerName = el('#partnerName');
+    const sessionCode = el('#sessionCode');
+    const privatePin = el('#privatePin');
+    const setupStatus = el('#setupStatus');
+    const formStatus = el('#formStatus');
+    const resultsStatus = el('#resultsStatus');
+    const checklistPanel = el('#checklistPanel');
+    const resultsPanel = el('#resultsPanel');
+    const progressBar = el('#progressBar');
+    const progressText = el('#progressText');
+    const grouped = items.reduce((a, item, index) => ((a[item.cat] ||= []).push({ ...item, index }), a), {});
+    const storageKey = (code) => `ynm-session-${code.trim().toLowerCase()}`;
+    function generateCode() { const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let out=''; for (let i=0;i<6;i++) out += chars[Math.floor(Math.random()*chars.length)]; return out; }
+    function setTheme(next) { document.documentElement.setAttribute('data-theme', next); el('[data-theme-toggle]').textContent = next === 'dark' ? '☀︎' : '☾'; }
+    function createChecklist() {
+      form.innerHTML = '';
+      Object.entries(grouped).forEach(([category, group]) => {
+        const wrap = document.createElement('section');
+        wrap.className = 'category';
+        wrap.innerHTML = `<div class="category-head"><h3 style="font-size:var(--text-lg);">${category}</h3><span class="tiny">${group.length} items</span></div>`;
+        group.forEach((item) => {
+          const card = document.createElement('article');
+          card.className = 'card';
+          card.innerHTML = `<div><div class="item-title">${item.title}</div><div class="item-note">${item.note}</div></div><div class="choices" role="radiogroup" aria-label="${item.title}"><div class="choice"><input id="yes-${item.index}" type="radio" name="item-${item.index}" value="yes"><label class="yes" for="yes-${item.index}">Yes</label></div><div class="choice"><input id="maybe-${item.index}" type="radio" name="item-${item.index}" value="maybe"><label class="maybe" for="maybe-${item.index}">Maybe</label></div><div class="choice"><input id="no-${item.index}" type="radio" name="item-${item.index}" value="no"><label class="no" for="no-${item.index}">No</label></div></div>`;
+          wrap.appendChild(card);
+        });
+        form.appendChild(wrap);
+      });
+      form.addEventListener('change', updateProgress);
+      updateProgress();
+    }
+    function updateProgress() { const answered = items.filter((_, i) => form.querySelector(`input[name="item-${i}"]:checked`)).length; const pct = Math.round((answered/items.length)*100); progressBar.style.width = `${pct}%`; progressText.textContent = `${answered} of ${items.length} complete`; }
+    function getOwnAnswers() { return items.map((_, i) => form.querySelector(`input[name="item-${i}"]:checked`)?.value || ''); }
+    function saveSession() {
+      const code = sessionCode.value.trim().toLowerCase(); const me = personName.value.trim(); const partner = partnerName.value.trim(); const pin = privatePin.value.trim(); const answers = getOwnAnswers();
+      if (!code || !me || !partner || pin.length < 4) { formStatus.className = 'status error'; formStatus.textContent = 'Enter both names, a room code, and a 4 to 8 digit PIN before saving.'; return; }
+      if (answers.some(v => !v)) { formStatus.className = 'status error'; formStatus.textContent = 'Please answer every item so the comparison is complete.'; return; }
+      let session = {}; try { session = JSON.parse(localStorage.getItem(storageKey(code)) || '{}'); } catch {}
+      session[me] = { partner, pin, answers, savedAt: new Date().toISOString() };
+      localStorage.setItem(storageKey(code), JSON.stringify(session));
+      formStatus.className = 'status success'; formStatus.textContent = 'Saved on this device. Have your partner use the same room code and save theirs too.'; renderResults();
+    }
+    function renderCards(container, list, tone) { container.innerHTML = ''; if (!list.length) { container.innerHTML = '<div class="result-card"><p class="tiny">Nothing here yet.</p></div>'; return; } list.forEach(item => { const div = document.createElement('div'); div.className = 'result-card'; div.style.background = tone; div.innerHTML = `<strong>${item.title}</strong><p class="tiny" style="margin-top:.35rem;">${item.note}</p>`; container.appendChild(div); }); }
+    function renderResults() {
+      const code = sessionCode.value.trim().toLowerCase(); if (!code) { resultsPanel.classList.remove('hidden'); return; }
+      let data = {}; try { data = JSON.parse(localStorage.getItem(storageKey(code)) || '{}'); } catch {}
+      const me = personName.value.trim();
+      if (!data[me]) { resultsPanel.classList.remove('hidden'); resultsStatus.className = 'status warn'; resultsStatus.textContent = 'Save your own answers first to unlock comparison.'; return; }
+      const partnerKey = Object.keys(data).find(name => name !== me);
+      if (!partnerKey) { resultsPanel.classList.remove('hidden'); resultsStatus.className = 'status warn'; resultsStatus.textContent = 'Waiting for your partner to save answers with the same room code.'; renderCards(el('#mutualYes'), [], 'var(--color-surface-2)'); renderCards(el('#mutualMaybe'), [], 'var(--color-surface-2)'); renderCards(el('#partnerYes'), [], 'var(--color-surface-2)'); renderCards(el('#partnerMaybe'), [], 'var(--color-surface-2)'); return; }
+      const myData = data[me], partnerData = data[partnerKey]; const partnerYes = [], partnerMaybe = [], mutualYes = [], mutualMaybe = [];
+      items.forEach((item, i) => { const mine = myData.answers[i], theirs = partnerData.answers[i]; if (theirs === 'yes') partnerYes.push(item); if (theirs === 'maybe') partnerMaybe.push(item); if (mine === 'yes' && theirs === 'yes') mutualYes.push(item); if ((mine === 'maybe' && theirs !== 'no') || (theirs === 'maybe' && mine !== 'no')) mutualMaybe.push(item); });
+      resultsPanel.classList.remove('hidden'); resultsStatus.className = 'status success'; resultsStatus.textContent = `${me} and ${partnerKey} are both saved. This view hides all no responses.`;
+      renderCards(el('#mutualYes'), mutualYes, 'var(--color-success-soft)'); renderCards(el('#mutualMaybe'), mutualMaybe, 'var(--color-warning-soft)'); renderCards(el('#partnerYes'), partnerYes, 'color-mix(in srgb, var(--color-success-soft) 70%, var(--color-surface-2))'); renderCards(el('#partnerMaybe'), partnerMaybe, 'color-mix(in srgb, var(--color-warning-soft) 70%, var(--color-surface-2))');
+    }
+    function begin() { if (!sessionCode.value.trim()) sessionCode.value = generateCode(); checklistPanel.classList.remove('hidden'); setupStatus.className = 'status success'; setupStatus.textContent = `Room code ${sessionCode.value.trim().toUpperCase()} is ready.`; checklistPanel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    el('#generateCode').addEventListener('click', () => sessionCode.value = generateCode());
+    el('#beginChecklist').addEventListener('click', begin);
+    el('#saveResponses').addEventListener('click', saveSession);
+    el('#openResults').addEventListener('click', () => { renderResults(); resultsPanel.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    el('#refreshResults').addEventListener('click', renderResults);
+    el('#startHost').addEventListener('click', begin);
+    el('#joinGuest').addEventListener('click', () => { el('#setupPanel').scrollIntoView({ behavior: 'smooth', block: 'start' }); sessionCode.focus(); });
+    el('[data-theme-toggle]').addEventListener('click', () => { const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; setTheme(current === 'dark' ? 'light' : 'dark'); });
+    setTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    createChecklist();
+  </script>
+</body>
+</html>
